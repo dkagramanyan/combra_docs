@@ -39,7 +39,7 @@ Thresholding and vertex angles ({py:mod}`combra.angles`)
   of Points Required to Represent a Digitized Line or its Caricature",
   *Cartographica* 10(2), 112–122, 1973.
 
-Contours ({py:mod}`combra.angles`, {py:mod}`combra.ellipse`, {py:mod}`combra.graph`)
+Contours ({py:mod}`combra.angles`, {py:mod}`combra.ellipse`)
 : J. Canny, "A Computational Approach to Edge Detection", *IEEE TPAMI* 8(6),
   679–698, 1986.
 : S. Suzuki and K. Abe, "Topological Structural Analysis of Digitized Binary
@@ -70,6 +70,5 @@ Image-feature metrics ({py:mod}`combra.metrics`)
 : M. Oquab et al., "DINOv2: Learning Robust Visual Features without
   Supervision", *TMLR* 2024 (FD-DINOv2).
 
-Crack paths ({py:mod}`combra.graph`)
-: J. Y. Yen, "Finding the k shortest loopless paths in a network",
-  *Management Science* 17(11), 712–716, 1971.
+Crack growth ({py:mod}`combra.graph`)
+: R. Bellman, *Dynamic Programming*, Princeton University Press, 1957.

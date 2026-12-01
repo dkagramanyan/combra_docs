@@ -1,41 +1,49 @@
-# Crack graph (combra.graph)
+# Crack growth (combra.graph)
 
 ```{eval-rst}
 .. module:: combra.graph
 .. currentmodule:: combra.graph
 ```
 
-Crack propagation modeled as a search on a graph: the contour vertices of a
-cracked SEM image become nodes, short segments between them become edges typed
-by the phase they cross, and a crack is a lowest-energy path from the top of
-the image to the bottom.
+A crack grown downwards in straight segments through the phase map of a labelled
+micrograph: binder, carbide-binder boundary, carbide and carbide-carbide boundary.
+At every step the cheapest chain of segments over a look-ahead is found exactly and
+its first segment kept. A segment costs its length times the mean energy of the
+cells under it plus a penalty for leaning; a turn between segments costs a bending
+stiffness; binder costs more where its layer is thicker. Grains can be given an easy
+direction (for example from an orientation map) along which carbide is cheaper.
+See {doc}`/examples/crack_growth`.
 
 ```python
 from combra import graph
 ```
 
-## Building the graph
-
-```{eval-rst}
-.. autosummary::
-   :toctree: generated/
-   :nosignatures:
-
-   extract_graph_nodes
-   build_crack_graph
+```{versionchanged} 0.40.0
+The crack graph of contour vertices and its shortest energy paths are removed;
+`combra.graph` holds only the segment model.
 ```
 
-## Energies and paths
+## Growing a crack
 
 ```{eval-rst}
 .. autosummary::
    :toctree: generated/
    :nosignatures:
 
-   EnergyWeights
-   find_shortest_energy_paths
-   build_energy_grid
-   optimize_path_energies
+   phase_map
+   CrackEnergies
+   grow_crack
+   crack_distance
+```
+
+## Fitting to a known crack
+
+```{eval-rst}
+.. autosummary::
+   :toctree: generated/
+   :nosignatures:
+
+   fit_crack
 ```
 
 ## Plotting
@@ -45,6 +53,5 @@ from combra import graph
    :toctree: generated/
    :nosignatures:
 
-   plot_graph
-   plot_paths
+   plot_crack
 ```

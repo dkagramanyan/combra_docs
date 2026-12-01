@@ -44,6 +44,10 @@ Python 3.12 or newer is required.
 `bresenham` and `radio-beam` were dropped, and in 0.17.1 the empty `graph` extra.
 ```
 
+```{versionchanged} 0.40.0
+`networkx` is no longer a dependency of combra (scikit-image still installs it).
+```
+
 The image-feature metrics score in-memory image batches and use CUDA when
 available, falling back to CPU. {py:func}`~combra.metrics.compute_fid` uses the
 [pytorch-fid](https://github.com/mseitzer/pytorch-fid) InceptionV3 backbone,

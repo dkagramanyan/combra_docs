@@ -64,11 +64,11 @@ resolution
   Paired with {term}`kind` it identifies a *panel* — one row/column cell of a
   comparison grid.
 
-edge type
-  The phase a crack-graph edge crosses: `0` = Co (binder), `1` = WC-Co
-  (interface), `2` = WC (carbide), `3` = WC-WC (grain boundary). Each is
-  weighted by the matching field of {py:class}`combra.graph.EnergyWeights`
-  during the shortest-energy-path search.
+phase map
+  The phase of every pixel of a labelled micrograph, from
+  {py:func}`combra.graph.phase_map`: `0` = Co (binder), `1` = WC-Co (interface),
+  `2` = WC (carbide), `3` = WC-WC (grain boundary). Each is priced by the matching
+  field of {py:class}`combra.graph.CrackEnergies` when a crack is grown.
 
 fractal dimension
   The box-counting dimension of a binary image or a single contour: the slope of

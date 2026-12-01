@@ -51,7 +51,7 @@ The contours are the boundaries of the cobalt regions instead of the outer borde
 the Canny edges of the three-level map (0/127/254). Two pools 1–3 px apart had touching
 edge lines and were traced as one polygon, with chords across the carbide and angles
 near 0° and 360° at the join. The three-level map (`combra.angles._core.binary_map`) is
-still built for the crack graph and the MVEE fit.
+still built for the MVEE fit.
 ```
 
 ```{versionchanged} 0.35.0

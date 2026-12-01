@@ -28,7 +28,7 @@ numbers are read, and how a function is deprecated and removed.
 | {doc}`combra.contours <contours>` | Areas of the cobalt regions and the cobalt fraction |
 | {doc}`combra.image <image>` | Measures computed on an image |
 | {doc}`combra.metrics <metrics>` | Real-vs-generated metrics, convergence, training-loop evaluation |
-| {doc}`combra.graph <graph>` | Crack graph and lowest-energy crack paths |
+| {doc}`combra.graph <graph>` | Crack grown in straight segments on a label map |
 | {doc}`combra.synth <synth>` | Generated pools with an exact truth and the method benchmark |
 | {doc}`combra.exceptions <exceptions>` | Error types |
 
@@ -53,7 +53,7 @@ combra.exceptions <exceptions>
 combra follows the conventions of the wider scientific-Python stack.
 
 Functions
-: `verb_noun`, never `get_*` — `load_crack`, `build_crack_graph`,
+: `verb_noun`, never `get_*` — `load_crack`, `grow_crack`,
   `plot_density`.
 
 Results

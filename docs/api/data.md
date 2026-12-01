@@ -45,6 +45,12 @@ the cobalt regions of every image and their Weibull fit ({doc}`/user_guide/areas
 Zero-argument loaders for the images under `combra/data/`, sized for examples
 and smoke tests.
 
+```{versionadded} 0.40.0
+{py:func}`~combra.data.load_crack_labels`: the hand label map and the hand-traced
+crack of {py:func}`~combra.data.load_crack`, with the Label Studio annotation they were
+made from.
+```
+
 ```{eval-rst}
 .. autosummary::
    :toctree: generated/
@@ -52,6 +58,7 @@ and smoke tests.
 
    load_microstructure
    load_crack
+   load_crack_labels
 ```
 
 ## Polyamide fractures

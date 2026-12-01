@@ -80,10 +80,9 @@ see {doc}`synth`.
 
 ## Other tooling
 
-{py:mod}`combra.graph` is a separate analysis: it converts a
-binarized crack image into a directed graph whose edges are classified by the
-phase they cross (Co, WC-Co, WC, WC-WC), then searches for minimum-energy
-propagation paths.
+{py:mod}`combra.graph` is a separate analysis: it grows a crack in straight
+segments through the phase map of a labelled micrograph (Co, WC-Co, WC, WC-WC) and
+fits the phase energies to a known crack; see {doc}`../examples/crack_growth`.
 
 {py:class}`combra.data.PolyamideFractureDataset` applies the fractal-dimension
 and contour-size measures to a different material, frames of a polyamide

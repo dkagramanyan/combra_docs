@@ -7,6 +7,25 @@ combra's changelog, and pointers to the four model repos' own.
 The authoritative copy is `CHANGELOG.md` in the combra repository; the highlights
 below track what changes for a *user* of the library.
 
+### 0.40.0
+
+**Changed (breaking).** {py:mod}`combra.graph` is replaced by a crack grown in straight
+segments on the phase map of a labelled micrograph; see {doc}`/examples/crack_growth`.
+{py:func}`combra.graph.phase_map` gives the phase of every pixel,
+{py:func}`combra.graph.grow_crack` grows the crack (optionally with an easy direction per
+grain, for example from an orientation map), {py:func}`combra.graph.fit_crack` fits the
+energies to a known crack, {py:func}`combra.graph.crack_distance` scores a path and
+{py:func}`combra.graph.plot_crack` draws it. The crack graph of contour vertices, its
+shortest energy paths, `EnergyWeights` and the graph plots are removed, and so is the
+`networkx` dependency.
+
+**Added.** {py:func}`combra.data.load_crack_labels`: the hand label map and the
+hand-traced crack of the bundled cracked micrograph, with the Label Studio annotation they
+were made from (importable into Label Studio).
+
+**Effect.** On the bundled crack the fitted model is 19.6 px from the real crack; the
+same crack shifted sideways by 60–150 px is fitted no closer than 29.0 px.
+
 ### 0.39.0
 
 The angles, semi-axes, areas and free paths are fitted one way: maximum likelihood of
@@ -773,8 +792,8 @@ figure is unchanged.
 
 **Changed**
 
-- {py:func}`~combra.graph.plot_paths` reads the `path_len_pixels` column that
-  {py:func}`~combra.graph.find_shortest_energy_paths` writes; drop any rename to
+- `plot_paths` reads the `path_len_pixels` column that
+  `find_shortest_energy_paths` writes; drop any rename to
   `path_len_pixel`.
 - Importing the metrics plots no longer loads tensorboard, and the fractal
   module no longer loads torch until it is used.
@@ -784,7 +803,7 @@ figure is unchanged.
 - {py:meth}`~combra.data.MicrostructureDataset.generate_angles` and
   {py:meth}`~combra.data.MicrostructureDataset.generate_beams` write the
   per-image series in image order, so repeated runs give identical parquets.
-- {py:func}`~combra.graph.plot_graph` draws edge types outside 0–3 in gray
+- `plot_graph` draws edge types outside 0–3 in gray
   instead of raising.
 - {py:func}`~combra.metrics.compare_folders` accepts a set of steps with
   `image_metrics=True`.
